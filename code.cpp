@@ -1,6 +1,3 @@
-/*
-Smallest Number in Array
-*/
 #include <bits/stdc++.h>
 using namespace std;
 int main()
